@@ -1,9 +1,12 @@
+# Profile archive · October 2022
+
+This repository preserves the GitHub introduction I first published on October 22, 2022.
+
+[Current profile](https://github.com/SADEGmv) · [Original 2022 commit](https://github.com/SADEGmv/SADEG-mv/commit/8359111bc35234492055bfa16e527260d04bc8a5)
+
+## Original introduction
+
 - 👋 Hi, I’m @SADEG-mv
 - 👀 I’m interested in Programming
 - 🌱 I’m currently learning Network security and Python
 - 💞️ I’m looking to collaborate on security and python
-
-<!---
-SADEG-mv/SADEG-mv is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
